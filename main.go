@@ -3,5 +3,5 @@ package main
 import "fmt"
 
 func main() {
-	fmt.Println("Точка развилки")
+	fmt.Println("Код из ветки SUPER-FEATURE")
 }
