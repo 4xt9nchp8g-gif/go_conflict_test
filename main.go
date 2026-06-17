@@ -3,5 +3,5 @@ package main
 import "fmt"
 
 func main() {
-	fmt.Println("Стартовый код")
+	fmt.Println("Код из ветки main")
 }
