@@ -3,5 +3,5 @@ package main
 import "fmt"
 
 func main() {
-	fmt.Println("Код из ветки MAIN-дубль два")
+	fmt.Println("Код из ветки Conflict")
 }
